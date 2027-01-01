@@ -65,6 +65,6 @@ Do not publish credentials, access tokens, or private messages.
 
 ## License
 
-Copyright (c) 2026 Tab0 Inc. All rights reserved. Official binary releases may
+Copyright (c) 2027 Tab0 Inc. All rights reserved. Official binary releases may
 be used only under the limited terms in [`LICENSE`](LICENSE). No open-source
 license is granted.
